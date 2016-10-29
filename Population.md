@@ -1,0 +1,1 @@
+A population is a set of [Genotypes](Genotype)
